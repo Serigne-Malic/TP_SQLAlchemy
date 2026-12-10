@@ -1,0 +1,12 @@
+# Fichiers CSV volumineux
+KboOpenData/*.csv
+
+# Environnement Python
+.venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Bases de données locales
+*.db
